@@ -1,0 +1,25 @@
+========================================================
+GUIA: COMO LLEVAR LA APLICACION A OTRA PC (INSTALADOR)
+========================================================
+
+Para poder instalar el sistema en la computadora principal del restaurante (o cualquier otra), necesitas empaquetar el código fuente que hicimos en un clásico programa "Setup.exe".
+
+Paso 1: Convertir código a Ejecutable
+--------------------------------------------------------
+Da doble click en el archivo `1_compilar_exe.bat`. 
+Esto abrirá una terminal negra que instalará PyInstaller automáticamente y congelará la aplicación entera junto con la interfaz en la carpeta `dist`.
+- Cuando termine, verás una carpeta llamada `dist\RestoAdmin\` en la raíz de tu proyecto. ¡Ese es el cerebro empaquetado!
+
+Paso 2: Crear el Instalador Profesional
+--------------------------------------------------------
+No podemos simplemente copiar e intentar pegar todo suelto en la otra computadora (es muy sucio y propenso a errores humanos). Lo empaquetaremos en un solo instalador.
+1. Descarga el programa gratuito estándar de la industria llamado "Inno Setup": https://jrsoftware.org/isdl.php
+2. Instala Inno Setup en tu computadora.
+3. Da doble click o abre en Inno Setup el archivo `2_Script_InnoSetup.iss` que está en esta carpeta `instalacion`.
+4. Una vez abierto en el programa, verás el código fuente del instalador. Solo dale al botón "Run" (el que tiene un triangulito verde en la barra superior de Inno Setup) o presiona F9.
+
+¡Listo!
+--------------------------------------------------------
+Dentro de la carpeta `instalacion\InstaladorFinal` aparecerá el archivo `Setup_RestoAdmin.exe`.
+
+Toma ESE archivo en un pendrive (USB), llévalo al otro computador de Windows que quieras, ábrelo, y te dará la típica bienvenida de "Siguiente > Siguiente > Instalar", finalizando con un acceso directo en tu escritorio.
